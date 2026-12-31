@@ -24,6 +24,7 @@ Here below are all the sites for which I have set up public analytics:
 |10.|[par-le.github.io/gioco](https://par-le.github.io/gioco)|[plausible.io/par-le.github.io](https://plausible.io/par-le.github.io)|[github.com/par-le/gioco](https://github.com/par-le/gioco)|
 |11.|[py4ai.com](https://py4ai.com)|[plausible.io/py4ai.com](https://plausible.io/py4ai.com)|[github.com/pietroppeter/py4ai](https://github.com/pietroppeter/py4ai)|
 |12.|[pietroppeter.github.io/blog](https://pietroppeter.github.io/blog)|[plausible.io/pietroppeter.github.io%2Fblog](https://plausible.io/pietroppeter.github.io%2Fblog)|[github.com/pietroppeter/blog](https://github.com/pietroppeter/blog)|
+|13.|[pietroppeter.github.io/narry](https://pietroppeter.github.io/narry)|[plausible.io/pietroppeter.github.io%2Fnarry](https://plausible.io/pietroppeter.github.io%2Fnarry)|[github.com/pietroppeter/narry](https://github.com/pietroppeter/narry)|
 
 note that on `wordle-it` website statistics are tracked randomly once every N pageviews (N currently 40).
 
@@ -49,6 +50,7 @@ let data = [
   ("par-le.github.io/gioco", "plausible.io/par-le.github.io", ""),
   ("py4ai.com", "", "github.com/pietroppeter/py4ai"),
   ("pietroppeter.github.io/blog", "", ""),
+  ("pietroppeter.github.io/narry", "", ""),
 ]
 
 var result = """
